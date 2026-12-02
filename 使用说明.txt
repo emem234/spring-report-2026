@@ -1,0 +1,26 @@
+2026 春节门店经营与人口流动分析报告 · 分享版
+================================================
+
+【方式一：本地直接打开】
+解压后双击 index.html，用浏览器（Chrome / Edge）打开即可查看完整报告。
+点击顶部导航可切换 5 个专题页；页面底部「数据下载」可获取全部明细表。
+
+【方式二：发布为公网链接（可发给他人在线访问）】
+本目录是标准静态站点，可部署到任意静态托管服务。推荐 GitHub Pages，已附一键脚本：
+
+  Windows 用户请安装 Git Bash 后执行：
+  1) 安装 GitHub CLI：winget install --id GitHub.cli
+  2) 登录：gh auth login
+  3) 在本目录执行：bash deploy_github_pages.sh <你的GitHub用户名> spring-report-2026
+  4) 脚本会自动建仓库、推送、开启 Pages，并输出形如
+     https://<用户名>.github.io/spring-report-2026/ 的分享链接
+
+手动方式：新建公开仓库 → 上传本目录全部文件 → Settings → Pages → Source 选 main 分支根目录 → 得到上述链接。
+其他托管：腾讯云 COS / 阿里云 OSS 开启静态网站，或放到自建 Nginx / Apache 站点根目录。
+
+【目录结构】
+index.html                    综合报告主页（含数据下载入口）
+01~05_*.html                  5 个专题页
+_dl/                          报告内所有可下载明细表（CSV）
+
+所有文件均为自包含静态资源，无外部依赖，地图、样式、数据均已内嵌。
